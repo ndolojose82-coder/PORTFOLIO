@@ -15,7 +15,7 @@ I enjoy learning new technologies, solving problems through programming, and dev
 Technical Skills
 
 - **Frontend Development:** HTML5, CSS3, JavaScript
-- **Programming:** Python, C++
+- **Programming:** Python
 - **Database Management:** SQL, PostgreSQL
 - **Tools:** Git, GitHub, VS Code, PyCharm
 - **Desktop Development:** Python Tkinter
