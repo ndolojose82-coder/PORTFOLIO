@@ -1,9 +1,10 @@
 body{
     margin: 0;
-   background-color:#081020;
+   background-color:	#F3F6F4;
    padding: 0;
    width: 100%;
    overflow-x: hidden;
+   	color: #26352D;
 }
 
 
@@ -18,10 +19,11 @@ section{
     justify-content: space-between;
     flex-wrap: nowrap;
     align-items: center;
-    background-color:#081018;
+    background-color:	#123D2A;
     position: fixed;
     width: 100%;
     z-index: 1000;
+
   
 
 }
@@ -31,7 +33,7 @@ section{
   
 }
 .button-view{
-  background-color: #00ff66;
+  background-color:#1F6B45;
   color: #ffffff;
   border: none;
 
@@ -43,21 +45,23 @@ section{
 }
 
 .button-contact{
-  color: #00ff66;
-  border: 1px solid #00ff66;
+  background-color: 	#1F6B45;
+  color: 	#FFFFFF;
+  border: none;
+
 }
 .logo{
     font-size: 1.2rem;
     font-weight: bold;
     white-space: nowrap;
-    color:#fff;
+     color: 		#FFFFFF;
     margin-left: 30px;
     font-weight: bold;
     font-family: Arial, Helvetica, sans-serif;
 }
 
 .highlight{
-  color: #00ff66;
+
   font-weight: bold;
 }
 .nav-links{
@@ -67,7 +71,7 @@ section{
     padding: 20px;
 }
 .nav-links a{
-    color: white;
+      color: 		#FFFFFF;
     text-decoration: none;
     font-size: 1rem;
     transition: color 0.2s ease;
@@ -78,8 +82,8 @@ section{
 
 }
 .nav-links a:hover{
-  color: #00ff66;
-  border-bottom:1px solid #00ff66;
+  color: 	#A7D7B8;
+  border-bottom:1px solid 	#75B88D;
 }
 
 @media(max-width:620px){
@@ -105,6 +109,7 @@ section{
   padding: 64px 24px; 
   max-width: 1100px;
   margin: 0 auto;
+  background-color: 	#EAF1EC;
 }
 .project-card{
   display: grid; 
@@ -116,9 +121,10 @@ section{
   margin: auto;
   padding: 20px;
 
+
 }
 .project-card2{
-  background-color:  #222;
+  background-color:  white;
   overflow: hidden;
   border-radius: 15px;
   transition: 0.3s ease;
@@ -138,19 +144,19 @@ section{
 }
 .project-status{
   display: inline-block;
-  background-color:#00ff6688;
-  color: #fff;
+  background-color:#FFFFFF;
+  color: 	#123B2A;
   padding: 6px 12px;
   font-size: 14px;
   font-weight: bold;
   border-radius: 15px;
 }
 .project-info p{
-  color: #fff;
+  color: 	#536158;
   line-height: 1.7;
 }
 .project-info h3 {
-    color: white;
+    color: 	#123D2A;
     margin: 15px 0;
     font-size: 20px;
 }
@@ -162,8 +168,8 @@ section{
   margin: 18px 0;
 }
 .project-tech span {
-    background: #00ff6688;
-    color: #fff;
+    background:	#EAF1EC;
+    color:	#1F6B45;
     padding: 7px 12px;
     border-radius: 6px;
     font-size: 15px;
@@ -171,9 +177,13 @@ section{
   font-weight: bold;
 }
 .project-view{
-  color: #00ff66;
-  border: 1px solid #00ff66;
+  border: none;
+  background-color: 	#1F6B45;
+  color: 	#FFFFFF;
 
+}
+.project-view:hover{
+  background-color: 	#164B32;
 }
 @keyframes view{
   from{
@@ -190,7 +200,7 @@ section{
     display: flex;
     flex-direction: column;
     height: 360px;
-    background: #f4f2ec;
+    background: 		#FFFFFF;
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 4px 14px rgba(0,0,0,0.25);
@@ -220,8 +230,8 @@ section{
   .pro .preview {
     padding: 10px 14px;
     font-weight: bold;
-    background: #222;
-    color: #fff;
+    background-color: 	#EAF1EC;
+    color: 	#123D2A;
   }
     .pro img {
     width: 100%;
@@ -233,11 +243,11 @@ section{
     .pro .div {
     flex: 1;
     overflow-y: auto;
-    background: rgba(0,0,0,0.75);
+    background: white;
     padding: 12px 16px;
   }
     .pro .div p {
-    color: #fff;
+    color:	#536158 ;
     font-size: 0.92rem;
     line-height: 1.45;
     margin: 0;
@@ -258,17 +268,18 @@ justify-content: space-between;
 box-sizing: border-box;
 align-items: center;
 gap: 40px;
+background-color: 	#F5F7F5;
 padding: 100px 10% 30px;
 }
 
 .h2{
 
     font-size: 3rem;
-    color:white ;
+    color:	#123D2A ;
     margin-bottom: 10px;
 }
 .head-h2{
-  color: #00ff66;
+  color:	#536158;
   font-size: 1rem;
   font-family: Arial, Helvetica, sans-serif;
 }
@@ -278,7 +289,7 @@ padding: 100px 10% 30px;
 p{
     font-size:1.4rem;
     font-family: Arial, Helvetica, sans-serif;
-    color: white;
+    color: 	#536158;
     
 }
 .image img{
@@ -399,7 +410,7 @@ h3{
 
 /* ABOUT SECTION */
 .about-section {
-     background-color:#081020;
+     background-color	:#EAF1EC;
     padding: 80px 8%;
     width: 100%;
 }
@@ -444,29 +455,29 @@ h3{
 /* ABOUT CONTENT */
 .about-content h2 {
     font-size: 38px;
-    color: #ffff;
+    color: 	#123D2A;
     margin: 10px 0;
 }
 
 .about-content h2 span {
-    color: #00ff66;
+    color:	#123D2A;
 }
 
 .section-label {
-    color: #00ff66;
+    color: 	#46564C;
     font-weight: bold;
     letter-spacing: 3px;
     font-size: 13px;
 }
 
 .about-content h3 {
-    color: #e5dfd2;
+    color: 	#123D2A;
     margin: 15px 0;
     font-size: 21px;
 }
 
 .about-content p {
-    color: #ffff;
+    color: 	#46564C;
     font-size: 15px;
     line-height: 1.8;
     margin-bottom: 15px;
@@ -516,8 +527,8 @@ h3{
 /* CONTACT BUTTON */
 .about-btn {
     display: inline-block;
-    background: #24352A;
-    color: white;
+    background:	#1F6B45;
+    color: 	#FFFFFF;
     padding: 13px 28px;
     text-decoration: none;
     border-radius: 7px;
@@ -601,6 +612,7 @@ button:hover{
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 30px;
+  background-color: 	#F5F7F5;
 }
  
 .contact-form{
@@ -612,7 +624,7 @@ button:hover{
   display: flex;
   flex-direction: column;
   gap: 8px;
-  background:#1e1e2f;
+  background:	#FFFFFF;
   border: 1px solid #1e1e2f;
   border-radius: 14px;
   padding: 36px;
@@ -621,7 +633,7 @@ button:hover{
 .form label{
   font-size: 13px;
   font-weight: 600;
-  color: #e0e0e0;
+  color: 	#123D2A;
   margin-top: 12px;
 }
  
@@ -638,17 +650,18 @@ button:hover{
   width: 100%;
   box-sizing: border-box;
   transition: border-color .15s ease;
+  color: 	#202B25	;
 }
  
 .form input::placeholder,
 .form textarea::placeholder{
-  color: #0f172a;
+  color: 	#87938B;
 }
  
 .form input:focus,
 .form textarea:focus{
   outline: none;
-  border-color: #0f172a;
+  border-color: 	#1F6B45;
 }
  
 .form textarea{
@@ -663,8 +676,8 @@ button:hover{
   align-items: center;
   justify-content: center;
   gap: 8px;
-  background:  #00ff66;
-  color: #f4f2ec;
+  background:  	#1F6B45;
+  color: #ffffff;
   border: none;
   border-radius: 8px;
   padding: 13px 22px;
@@ -809,13 +822,13 @@ button:hover{
   .social-media .icons a{ transition: none; }
 }
 .get{
-  color: #ffffff;
+  color:	#123D2A;
   text-align: center;
   font-size: 2.4rem;
   font-weight: bold;
 }
 .project-mind{
-  color: #ffffff;
+  color: 	#123D2A;
   text-align: center;
   font-size: 1.2rem;
 }
