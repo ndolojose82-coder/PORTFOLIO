@@ -63,6 +63,7 @@ section{
 .highlight{
 
   font-weight: bold;
+
 }
 .nav-links{
     list-style: none;
@@ -233,6 +234,7 @@ section{
     background-color: 	#EAF1EC;
     color: 	#123D2A;
   }
+
     .pro img {
     width: 100%;
     height: 180px;
@@ -253,7 +255,7 @@ section{
     margin: 0;
   }
  .project-tittle{
-  color: #ffffff;
+  color:	#123D2A;
   text-align: center;
   font-size: 2rem;
   font-weight: bold;
@@ -304,6 +306,7 @@ p{
 #skills{
   width: 100%;
   padding: 60px 24px;
+  background-color: 	#F5F7F5;
 
 }
 
